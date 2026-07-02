@@ -1,0 +1,10 @@
+# Artefactes LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.nav
+*.snm
+*.bbl
+*.blg
+*.synctex.gz

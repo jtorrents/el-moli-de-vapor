@@ -1,0 +1,901 @@
+% notes can be: hide, only or show
+\documentclass[ignorenonframetext,red,8pt,notes=hide]{beamer}
+
+\usepackage[utf8]{inputenc}
+\usepackage{beamerthemesplit}
+\usepackage{graphics}
+\usepackage[catalan, provide=*]{babel}
+\usepackage{url}
+\usepackage{times}
+\usepackage[T1]{fontenc}
+\usepackage{eurosym}
+\usepackage{hyperref}
+\usepackage{subfig}
+
+
+\usepackage{natbib}
+\usepackage{bibentry}
+\bibliographystyle{chicago}
+
+\usepackage{booktabs}
+
+
+% hack for beamer and natbib working together
+%\newcommand{\newblock}{}
+
+\mode<presentation>
+{
+	\usetheme{Warsaw}
+    % remove sections and subsections form each slide
+    \setbeamertemplate{headline}{}
+    %\setbeamertemplate{headline}{\vspace{0.05cm}}
+    % center frame titles
+    \setbeamertemplate{frametitle}[default][center]
+    % remove navigation buttons
+    \beamertemplatenavigationsymbolsempty
+% 	\usecolortheme{lily}
+}
+
+\mode<article>
+{
+  \usepackage{fullpage}
+  \usepackage{pgf}
+%  \setjobnamebeamerversion{beamerexample2.beamer}
+}
+
+\hypersetup{
+%   pdfpagemode=FullScreen, % Sembla que no funciona correctament
+  unicode=true,
+  pdftitle={Marx en els seus propis termes: els 10 primers capítols del Capital (Vol 1)},%
+  pdfauthor={Jordi Torrents},%
+  pdfcreator={},%
+  pdfproducer=PDFLaTeX,%
+  pdfsubject={},%
+  pdfkeywords={}%
+}
+
+\AtBeginSection[]{\frame{\frametitle{Continguts}\tableofcontents[current]}}
+
+\title{Marx en els seus propis termes}
+\subtitle{Els 10 primers capítols del Capital (Vol 1)}
+\author{Jordi Torrents}
+\institute{Endavant (OSAN)}
+\date{Primavera 2026}
+
+\begin{document}
+%\nobibliography*
+
+\begin{frame}[label=portada]
+\maketitle
+\end{frame}
+
+\begin{frame}[label=toc]
+\frametitle{Continguts}
+\tableofcontents
+\end{frame}
+
+\section{Objectius d'aquesta xerrada}
+
+\begin{frame}
+\frametitle{Objectius d'aquesta xerrada}
+
+
+\begin{block}{Conceptes centrals en el treball de Marx}
+\begin{itemize}
+\item Explicar en profunditat alguns dels conceptes centrals del treball de Karl Marx.
+\item Fer-ho en els seus propis termes i seguint l'ordre establert en el Volum I de El Capital.
+\item Marx demostra que l'explotació és inherent al sistema capitalista, fins i tot quan funciona exactament com els teòrics del liberalisme diuen que hauria de funcionar. Arribar a aquesta conclusió requereix construir pas a pas un aparell conceptual que comença amb una pregunta aparentment senzilla: què és una mercaderia?
+\end{itemize}
+\end{block}
+
+
+\begin{block}{Facilitar la lectura directa de Marx}
+\begin{itemize}
+\item Val la pena llegir a Marx, especialment El Capital.
+\item Però no és senzill, especialment els tres primers capítols. Algunes recomanacions:
+\begin{itemize}
+\item No cal entendre-ho tot a la primera lectura: continuar llegint tot.
+\item Marx al prefaci a l'edició francesa (1872):
+{\small\begin{quotation}
+«No hi ha camí reial cap a la ciència, i només aquells que no temen la fatiga d'escalar els seus camins escarpats tenen la possibilitat d'arribar als seus cims lluminosos.» \cite[104]{marx:1990}
+\end{quotation}}
+\item A mesura que avancem en els continguts del llibre es fa més senzill d'entendre, i també s'entén retrospectivament les parts inicials. 
+\end{itemize}
+\end{itemize}
+\end{block}
+
+% \begin{block}{Bibliografia}
+% \begin{itemize}
+% \item Marx, K. (1990). \textit{Capital: a critique of political economy. Volume 1.} Penguin Books in association with New Left Review.
+% \item Harvey, D. (2010). \textit{A companion to Marx’s Capital, Volume 1.} Verso Books.
+% \item \href{http://davidharvey.org/reading-capital/}{http://davidharvey.org/reading-capital/}
+% \end{itemize}
+% \end{block}
+
+\end{frame}
+
+
+\section{Conceptes centrals de l'obra de Karl Marx}
+
+\subsection{L'obra de Karl Marx}
+
+\begin{frame}
+\frametitle{L'obra de Karl Marx}
+
+El projecte intel·lectual de Marx era extremadament ambiciós: explicar i analitzar científicament el mode de producció capitalista amb l'objectiu d'enderrocar-lo.
+
+No és estrany doncs que quedés inacabat.
+
+\begin{block}{Les arrels del pensament de Marx}
+\begin{description}
+\item[Economia política clàssica] Majoritàriament anglosaxona amb autors com Smith, Malthus, Ricardo, etc ... Marx els pren com a punt de partida però els sotmet a una profunda anàlisi crítica.
+
+\item[Filosofia crítica] Majoritàriament alemanya. Fonamentada en la filosofia clàssica grega (Epicur, Aristòtil, ...) d'autors com Spinoza, Leibniz, Kant i Hegel. Però no només d'autors alemanys: Descartes i Rousseau van tenir també una gran influència.
+
+\item[Socialisme utòpic] Majoritàriament francesa amb autors com Saint-Simon, Fourier, Babeuf, Blanqui, Tristan, Proudhon etc...
+\end{description}
+
+\end{block}
+
+Marx però es va esforçar per diferenciar-se i va criticar ferotgement aquestes tradicions de pensament: volia aconseguir els objectius del socialisme utòpic aprofundint en els problemes plantejats per l'economia política amb les seves pròpies eines i les de la filosofia crítica.
+\end{frame}
+
+
+\begin{frame}
+\frametitle{Volum I del Capital}
+
+Anàlisi del mode de producció capitalista des del punt de vista de la \textbf{producció} (i no pas del mercat).
+
+\begin{block}{El mètode de Marx}
+Cal diferenciar entre el mètode d'investigació (que descendeix de la realitat als conceptes profunds que expliquen com funciona) i el mètode de presentació (que ascendeix dels conceptes per explicar la realitat).
+
+{\small\begin{quotation}
+«El mètode de presentació ha de diferir formalment del mètode d'investigació. Aquest últim ha d'apropiar-se del material en detall, analitzar les seves diferents formes de desenvolupament i rastrejar la seva connexió interna. Només un cop feta aquesta tasca es pot presentar adequadament el moviment real.» \cite[102]{marx:1990}
+\end{quotation}}
+\end{block}
+
+\begin{block}{Implicacions}
+\begin{itemize}
+\item En el Volum I del Capital Marx no ens explica el seu mètode d'investigació. Es limita a partir de conceptes profunds per explicar la producció en el Capitalisme.
+\item Aquests conceptes són el fonament de totes les obres de Marx.
+\end{itemize}
+\end{block}
+
+\end{frame}
+
+
+\begin{frame}
+\frametitle{Llegir el Capital avui en dia}
+
+\begin{block}{Condicionants històrics}
+\begin{itemize}
+\item En els primers capítols es presenten conceptes difícils donant per entès que el lector els seguirà fàcilment perquè eren comuns en les obres d'economia política de l'època.
+\item En capítols posteriors explica conceptes amb més detall perquè eren molt innovadors i originals a la seva època. Nosaltres hi estem més familiaritzats.
+\item A vegades és difícil captar la ironia.
+\end{itemize}
+\end{block}
+
+\begin{block}{Referències a la cultura popular i culta de l'època}
+\begin{itemize}
+\item Obres i mites de la Grècia clàssica.
+\item Obres i autors del renaixement i la il·lustració: Shakespeare, Goethe, Balzac, Shelley, ...
+\item Però també contes de fades, de vampirs i homes llop, gallines que ponen ous d'or ...
+\end{itemize}
+\end{block}
+
+\end{frame}
+
+\subsection{Mercaderies: valor d'ús i valor de canvi}
+
+
+\begin{frame}[label=]
+\frametitle{Mercaderies: valor d'ús i valor de canvi}
+
+\begin{block}{La \textbf{mercaderia} com a punt de partida de l'anàlisi}
+
+{\small\begin{quotation}
+«La riquesa de les societats en què domina el mode de producció capitalista es presenta com una immensa acumulació de mercaderies; la mercaderia individual es presenta com la seva forma elemental. La nostra investigació comença, per tant, amb l'anàlisi de la mercaderia.» \cite[125]{marx:1990}
+\end{quotation}}
+
+Una mercaderia és qualsevol cosa que es ven i es compra i que és un producte del treball humà. Les mercaderies són un dels elements essencials de la societat capitalista. Tothom les ha de comprar per tal de sobreviure.
+\end{block}
+
+\begin{columns}[c]
+\begin{column}{0.5\textwidth}
+
+\begin{block}{Valor d'ús}
+La utilitat d'un objecte o servei per tal de cobrir un desig o una necessitat humana.
+\begin{itemize}
+\item Essencialment heterogeni i diferent per cada persona (incommensurable).
+\item Les mercaderies difereixen qualitativament.
+\item No tots els valors d'ús són mercaderies però les mercaderies han de tenir valor d'ús.
+\end{itemize}
+\end{block}
+\end{column}
+
+\begin{column}{0.5\textwidth}
+
+\begin{block}{Valor de canvi}
+La capacitat d'una mercaderia per ser intercanviada per una altra mercaderia.
+\begin{itemize}
+\item Essencialment homogeni i comú a grans grups de persones (commensurable).
+\item Les mercaderies difereixen quantitativament.
+\item És la representació del treball humà inclòs en cada mercaderia.
+\end{itemize}
+\end{block}
+
+\end{column}
+\end{columns}
+\end{frame}
+
+
+\begin{frame}[label=]
+\frametitle{La doble naturalesa del treball}
+
+La dualitat valor d'ús / valor de canvi de la mercaderia correspon a una dualitat en el treball que la produeix. Marx considera que aquesta distinció és una de les seves contribucions originals més importants \cite[132]{marx:1990}.
+
+\begin{columns}[c]
+\begin{column}{0.5\textwidth}
+
+\begin{block}{Treball concret}
+L'activitat específica que crea valors d'ús: teixir, fusteria, agricultura, mineria, etc.
+\begin{itemize}
+\item Qualitativament diferent per a cada tipus de mercaderia.
+\item Crea la utilitat de les coses.
+\item Existeix en totes les formes de societat.
+\end{itemize}
+\end{block}
+\end{column}
+
+\begin{column}{0.5\textwidth}
+
+\begin{block}{Treball abstracte}
+El treball humà en general, independent de la seva forma concreta: la despesa d'energia humana (músculs, nervis, cervell) comuna a tot treball.
+\begin{itemize}
+\item Quantitativament mesurable en temps.
+\item Crea el \textbf{valor} de les mercaderies: el treball abstracte cristal·litzat.
+\item Només adquireix significat en societats on es produeixen mercaderies.
+\end{itemize}
+\end{block}
+
+\end{column}
+\end{columns}
+\end{frame}
+
+
+\begin{frame}[label=]
+\frametitle{El temps de treball socialment necessari}
+
+\begin{block}{El \textbf{Valor} d'una mercaderia}
+És el \textbf{temps de treball socialment necessari} per a produir-la.
+
+Per tant, el valor és una relació social; i com a tal és immaterial (no la pots tocar, sentir o veure directament) però objectiva (existeix independentment de la perspectiva o percepció dels individus).
+\end{block}
+
+\begin{block}{\textbf{Temps de treball socialment necessari}}
+És el temps de treball requerit per a produir qualsevol valor d'ús en les condicions de producció (tecnològiques, de condicions de treball, ...) d'una societat concreta.
+\end{block}
+
+Aquest plantejament de Marx és molt similar al de David Ricardo, excepte per l'èmfasi en el \textbf{temps de treball socialment necessari}.
+
+\begin{block}{El treball com a creador de valors d'ús}
+és condició necessària per a l'existència humana i és independent de totes les formes de societat perquè és el metabolisme entre humans i natura i per tant és essencial a la vida mateixa.
+\end{block}
+\end{frame}
+
+\subsection{El fetitxisme de la mercaderia}
+
+\begin{frame}[label=]
+\frametitle{El fetitxisme de la mercaderia}
+
+\begin{block}{El fetitxisme de la mercaderia}
+\begin{itemize}
+\item En el capitalisme el mecanisme de mercat fa que hi hagi relacions socials (relacions entre persones que desenvolupen el treball socialment necessari per produir una mercaderia) que es presenten com relacions entre coses (entre la mercaderia i els diners que costa).
+
+\item Considerem que el valor és un fet natural inherent a les mercaderies i no un constructe social.
+
+\item Marx ho compara amb la religió:
+{\small\begin{quotation}
+«Per trobar una analogia hem d'endinsar-nos en el regne nebulós de la religió. Allà els productes del cervell humà apareixen com figures autònomes dotades de vida pròpia, que entren en relacions entre si i amb el gènere humà. El mateix passa en el món de les mercaderies amb els productes de les mans dels homes. Això és el que anomeno el fetitxisme que s'adhereix als productes del treball tan aviat com són produïts com a mercaderies.» \cite[165]{marx:1990}
+\end{quotation}}
+
+\item Quan anem al supermercat només tenim en compte la relació entre la mercaderia que comprem i els diners que ens costa. Però els diners que ens costa està determinat pel treball socialment necessari per produir-les i per tant expressa una relació social. En el mercat s'invisibilitza les condicions de treball de les persones que han produït les mercaderies que comprem. Emmascara relacions socials com relacions entre coses.
+\end{itemize}
+\end{block}
+
+\end{frame}
+
+
+\subsection{Els diners}
+
+
+\begin{frame}[label=]
+\frametitle{Els diners: l'equivalent universal}
+
+\begin{block}{Els diners com a \textbf{universal equivalent}}
+\begin{itemize}
+\item Una mercaderia que juga el paper exclusiu d'expressar el valor de canvi de les altres mercaderies.
+
+\item Sorgeix amb el sistemes de comerç i intercanvi de mercat. Tot i que l'or i la plata eren mercaderies valuoses abans de la generalització del mercat el seu paper de diners només emergeix en sistemes de mercat.
+
+\item La representació del diner però no és mai perfecte perquè els diners són també una mercaderia que ha de ser produida. El valor és una relació entre mercaderies i per tant provar de determinar el valor d'una mercaderia només observant la mercaderia mateixa seria com intentar descriure la gravetat mirant només una pedra. 
+\end{itemize}
+\end{block}
+
+\begin{block}{Els diners internalitzen la dualitat de valors d'ús i de canvi}
+Per una banda operen com a mesura del valor (això és del treball socialment necessari) i per l'altra com mitjà de circulació i facilitador de l'intercanvi.
+
+Els diners tenen un element simbòlic i un de material.
+\end{block}
+\end{frame}
+
+\begin{frame}[label=]
+\frametitle{Els diners: mesura del valor}
+\begin{block}{Diners com a mesura del valor}
+\begin{itemize}
+\item Només sabem el preu d'una mercaderia quan la portem al mercat.
+\item Quan el diner és una mercaderia (pe or) també està subjecte al treball socialment necessari per a produir-lo.
+\item El preu i el valor poden divergir: el preu depèn de l'oferta i la demanda el valor del treball socialment necessari.
+\item Coses sense valor (sense treball socialment necessari) poden tenir preu (terres verges, la consciència i l'honor d'una persona, ...) però només les coses amb valor poden reproduir la vida humana.
+\item El valor regula els preus (l'oferta i la demanda) i estableix un equilibri (pe un cotxe val més que unes sabates).
+\item La relació exacta entre valors i preus és un dels punts més debatuts de la teoria (el «problema de la transformació», que Marx aborda al Volum III). Aquí n'hi ha prou amb la idea que el valor actua com a centre de gravetat al voltant del qual fluctuen els preus.
+\end{itemize}
+\end{block}
+\end{frame}
+
+\begin{frame}[label=]
+\frametitle{Els diners: mitjà de circulació}
+\begin{block}{Diners com a mitjà de circulació}
+\begin{itemize}
+\item L'intercanvi és una transacció en que el valor canvia de forma (de mercaderia a diners).
+\item Mercaderia -- Diners -- Mercaderia (M-D-M) (M-D = venda; D-M compra)
+\item Les mercaderies surten del cirquit d'intercanvi perquè els seus valors d'ús són consumits però els diners persisteixen. Per això tot i que cada venda és una compra hi pot haver sobreproducció (contradiu la llei de Say) i si has venut no tens per què comprar (crisi de demanda). Keynes recupera en part aquest argument.
+\item El diner-mercaderia (or) és ineficient per a la circulació de grans quantitats de mercaderies. Per això el paper del diner tendeix a ser eminentment simbòlic.
+\end{itemize}
+\end{block}
+\end{frame}
+
+\begin{frame}[label=]
+\frametitle{Els diners: acumulació i pagament}
+\begin{block}{Diners com a mitjà d'acumulació}
+\begin{itemize}
+\item Els diners acaben sent un objectiu en sí mateixos: estalvi i acumulació.
+\item L'acumulació de diners és ilimitada comparada amb els límits de l'acumulació de valors d'ús.
+\item L'acumulació de diners suposa poder social perquè permet disfrutar del producte del treball dels altres.
+\end{itemize}
+\end{block}
+
+\begin{block}{Diners com a mitjà de pagament}
+\begin{itemize}
+\item El venedor esdevé creditor i el comprador deutor.
+\item El crèdit emergeix de la tensió entre les funcions dels diners: l'or és una bona mesura del valor però és ineficient com a mitjà de circulació. El crèdit resol parcialment aquesta tensió.
+\item La relació creditor-deutor obre la possibilitat d'una nova forma de circulació: posar diners en circulació amb l'objectiu d'obtenir \textbf{més diners}.
+\end{itemize}
+\end{block}
+
+\end{frame}
+
+
+\subsection{La fórmula general del Capital}
+
+\begin{frame}[label=]
+\frametitle{La fórmula general del Capital}
+
+\begin{block}{Dels diners al Capital}
+\begin{itemize}
+\item El treballador o petit productor opera amb la fórmula M-D-M: ven una mercaderia per obtenir diners i comprar una altra mercaderia (valors d'ús). Els diners són un intermediari.
+\item Però els diners també es poden posar en circulació com a objectiu en si mateixos: Diner -- Mercaderia -- Diner' (D-M-D' on $D' > D$).
+\item No tot el diner és Capital: aquest només emergeix quan els diners són posats en circulació per fer més diners, no per obtenir valors d'ús que consumir.
+\end{itemize}
+\end{block}
+
+\begin{block}{Definició de Capital com a \textbf{procés}}
+El Capital és valor en moviment: és el procés de convertir diners en mercaderies, i aquestes una altra vegada en diners, amb l'objectiu de \textbf{fer més diners}.
+
+El procés de circulació D-M-D' és la fórmula general del Capital. L'increment $\Delta D$ és la plusvàlua. Aparentment sembla que el Capital es valoritza ell mateix: els diners creen diners, el Capital \textit{pon ous d'or}.
+
+{\small\begin{quotation}
+«El Capital és treball mort que, com un vampir, només viu xuclant treball viu, i viu més com més treball xucla.» \cite[342]{marx:1990}
+\end{quotation}}
+\end{block}
+
+\end{frame}
+
+
+\subsection{Capital i força de treball}
+
+\begin{frame}[label=]
+\frametitle{Capital i força de treball}
+
+\begin{block}{D'on prové la plusvàlua ($\Delta D$) en la fórmula D-M-D'?}
+\begin{itemize}
+\item El liberalisme clàssic postula que els intercanvis D a M i M a D' han de ser entre equivalents, així doncs no explica com és que $D' > D$.
+\item Tot i que els preus poden divergir del valor (per oferta i demanda) això no explica la plusvàlua.
+\item La plusvàlua s'ha d'explicar en termes del funcionament del sistema capitalista, no d'elements externs. El mercat no explica com es produeix la plusvàlua; cal analitzar el procés de producció.
+\item Per analitzar la plusvàlua Marx assumeix un sistema capitalista perfecte i aïllat d'altres sistemes socials (cosa que no es dóna a la pràctica però l'abstracció li permet afilar l'anàlisi).
+\end{itemize}
+\end{block}
+
+\begin{block}{Compra i venda de força de treball}
+\begin{itemize}
+\item La força de treball són les capacitat físiques, mentals i humanes que permeten produir valors d'ús i per tant confereix valor a les mercaderies.
+\item La força de treball és l'única mercaderia que en consumir-la genera valor.
+\item Per tal que la força de treball sigui una mercaderia, qui la posseeix: 
+\begin{itemize}
+\item n'ha de ser propietari legal per tal de poder-la vendre.
+\item no ha de poder treballar per sí mateix, això és, no pot disposar de mitjans de producció.
+\item no ha de tenir cap més mercaderia que li permeti obtenir els seus mitjans de subsistència.
+\end{itemize}
+\item Marx remarca que la proletarització no és un procés natural, té origens històrics concrets que analitza a la part final del Volum I.
+\end{itemize}
+\end{block}
+
+\end{frame}
+
+
+\begin{frame}[label=]
+\frametitle{El valor de canvi de la Força de Treball}
+
+\begin{block}{Una mercaderia única}
+\begin{itemize}
+\item Genera valor al consumir-la i el seu valor de canvi no s'estableix igual que les altres mercaderies.
+\item El valor de canvi de la força de treball és el treball socialment necessari per a produir les mitjans de subsistència i reproducció de la força de treball.
+\item La determinació de les necessitats de la subsistència i la reproducció tenen un component històric i moral: depenen de la lluita de classes i del desenvolupament històric.
+\item La força de treball es paga després d'haver-la utilitzat, no abans com totes les altres mercaderies.
+\item Marx però assumeix per a l'anàlisi que segueix que en en un moment concret el valor de canvi de la força de treball és conegut.
+\end{itemize}
+\end{block}
+
+\begin{block}{Analitzar el procés de producció}
+{\footnotesize\begin{quotation}
+«Deixem, doncs, en companyia del propietari dels diners i del propietari de la força de treball, aquesta esfera sorollosa, on tot passa a la superfície i a la vista de tothom, i seguim-los a l'àmbit ocult de la producció, al llindar del qual hi ha penjat un rètol que diu: \textit{No es permet l'entrada excepte per assumptes de negocis}. Aquí veurem, no només com el capital produeix, sinó com el capital mateix és produït. El secret de la generació de beneficis ha de ser finalment revelat.» \cite[279--280]{marx:1990}
+\end{quotation}}
+El mercat és l'espai de teorització del liberalisme: un espai de llibertat, individualisme i exposat a la llum pública. El taller i la fàbrica són àmbits on els teòrics del liberalisme quasi no han entrat i són molt més opacs que el mercat.
+\end{block}
+
+\end{frame}
+
+
+\begin{frame}[label=]
+\frametitle{El Procés de Treball i el Procés de Valorització}
+
+La producció està determinada per dues dimensions clau que emergeixen de les dues vessants del valor: el valor d'ús i el valor de canvi \cite[capítol 7]{marx:1990}.
+
+\begin{block}{El Procés de Treball com a universal}
+\begin{itemize}
+\item Considerat independentment del sistema social en què està immers.
+\item Interacció entre humans, i entre humans i la natura, amb l'objectiu de generar valors d'ús de qualsevol tipus.
+\item El treball és una condició necessària de l'existència humana ja que és el metabolisme que regula la interacció entre Humanitat i Natura.
+\item Això també ho fan altres organismes, el que distingeix es humans és la consciència, l'elaboració de plans, la disciplina i la voluntat. Les idees guien la pràctica que ens permet transformar la natura i la humanitat mateixa.
+\item Els principals elements del procés de treball són \cite[290]{marx:1990}: 
+\begin{itemize}
+\item treball en si (activitat orientada a un fi)
+\item objecte del treball
+\item instruments de treball
+\end{itemize}
+\item El Treball és també un procés: converteix una cosa en una altra amb l'objectiu de generar valors d'ús.
+\item Descrivint un procés de treball no podem deduir les relacions socials en què està immers.
+\end{itemize}
+\end{block}
+
+\end{frame}
+
+
+\begin{frame}[label=]
+\frametitle{El Procés de Treball i el Procés de Valorització}
+
+\begin{block}{El Procés de Valorització}
+\begin{itemize}
+\item procés d'extracció de la plusvàlua de la força de treball. Dos objectius principals \cite[293]{marx:1990}:
+\begin{itemize}
+\item produir un valor d'ús que tingui valor de canvi (una mercaderia)
+\item el valor de canvi ha de ser superior a la suma del valor de canvi de les mercaderies utilitzades per a la seva producció.
+\end{itemize}
+\item La força de treball és la que permet, al consumir-se aplicada al procés productiu, generar més valor que el que costa: la plusvàlua s'extreu \textbf{només} de la força de treball. 
+\item El procés de producció és organitzat pel capitalista a qui els treballadors han venut la seva força de treball.
+\item Tot el que és produït en el procés de producció és propietat del capitalista.
+\item El procés de circulació de Capital es pot representar \citep[121]{harvey:2010}:
+\end{itemize}
+$$D - M {{FT}\choose{MP}} \dotso PT \dotso M - D + \Delta D $$
+
+on:
+
+\begin{columns}[c]
+\begin{column}{0.5\textwidth}
+\begin{description}
+\item[D] Diners
+\item[M] Mercaderia
+\item[FT] Força de Treball
+\end{description}
+\end{column}
+
+\begin{column}{0.5\textwidth}
+\begin{description}
+\item[MP] Mitjans de Producció
+\item[PT] Procés de Treball
+\item[$\Delta D$] Increment de Diners
+\end{description}
+\end{column}
+\end{columns}
+\end{block}
+
+\end{frame}
+
+\subsection{La plusvàlua}
+
+\begin{frame}[label=]
+\frametitle{La plusvàlua}
+
+\begin{block}{Com es genera la plusvàlua}
+\begin{itemize}
+\item Els diners que es paguen per la força de treball (el valor de canvi) és el valor de les mercaderies necessàries per permetre als treballadors viure i reproduir-se.
+\item Les hores de treball que es requereixen per generar el valor d'aquest conjunt de mercaderies és menor que el total d'hores que efectivament es treballen.
+\item El valor generat en les hores de treball després que ja s'hagi generat el valor que costa la força de treball és la plusvàlua.
+\item Si un treballador cobra 100\euro\  al dia per treballar 8 hores i amb el seu treball genera 25\euro\  l'hora, en 4 hores haurà cobert el cost del seu salari. Les quatre hores restants i els 100\euro\  addicionals que generarà són la plusvàlua apropiada pel capitalista.
+\end{itemize}
+\end{block}
+
+\begin{block}{Implicacions}
+\begin{itemize}
+\item El valor d'ús de la força de treball és únic: el capitalista la paga pel que val (el seu valor de canvi), però al consumir-ne el valor d'ús genera més valor que el que n'ha pagat.
+\item La utopia liberal, encara que funcioni com els teòrics del liberalisme diuen (intercanvi entre equivalents al mercat) és una distopia pels treballadors perquè implica la seva explotació.
+\end{itemize}
+\end{block}
+
+\end{frame}
+
+
+\begin{frame}[label=]
+\frametitle{Alienació en la venda força de treball}
+
+\begin{block}{Alienació}
+\begin{itemize}
+\item Marx utilitza molt poc la paraula \textbf{alienació} en El Capital però s'hi refereix sovint.
+\item El treballador aliena la seva força de treball venent-la al capitalista, el qual:
+\begin{itemize}
+\item disposa de la força de treball aliena com li convé.
+\item és el propietari legítim del producte (el resultat) del procés de treball.
+\end{itemize}
+\item La capacitat de transformació de la natura del procés de treball apareix com una qualitat del Capital i del capitalista tot i que és el resultat del treball col·lectiu dels treballadors.
+\item Al no tenir el control del procés de treball el treballador experimenta el procés de treball, en part, com una coerció d'una força externa a la seva voluntat.
+\end{itemize}
+\end{block}
+
+\begin{block}{Els treballadors i la circulació $M-D-M$}
+\begin{itemize}
+\item Tot i que el Capital opera amb el mecanisme $D-M-D+\Delta D$, qui ven la seva força de treball opera amb el mecanisme $M-D-M$
+\item La mercaderia a que fa referència la primera $M$ és la força de treball, que permet obtenir diners per aconseguir les mercaderies de la $M$ final: els mitjans de subsistència i reproducció.
+\item Per tant no tot el diner és Capital.
+\end{itemize}
+\end{block}
+
+\end{frame}
+
+
+\subsection{Capital Constant i Capital Variable}
+
+\begin{frame}[label=]
+\frametitle{Capital Constant i Capital Variable}
+
+\begin{columns}[c]
+\begin{column}{0.5\textwidth}
+\begin{block}{Capital Constant}
+\begin{itemize}
+\item Treball pretèrit (o \textit{mort}) en forma de mercaderies que són utilitzades com a mitjans de producció en el procés de treball.
+\item Marx argumenta que el seu valor és transferit a les mercaderies produïdes en el procés de treball i que, per tant, no generen valor que no provingui del treball que ja tenen incorporat.    
+\item Inclou materials en brut, màquines, etc ... 
+\end{itemize}
+\end{block}
+\end{column}
+
+\begin{column}{0.5\textwidth}
+\begin{block}{Capital Variable}
+\begin{itemize}
+\item Invertit en comprar força de treball, és el treball \textit{viu} que \textit{ressuscita} el treball mort del Capital constant.
+\item Implicació política important: la força de treball té la capacitat de deixar inert el Capital constant simplement deixant de treballar. 
+\item La generació de plusvàlua és dóna exclusivament en el Capital Variable. 
+\item La força de treball té el paper clau i central en el procés productiu.
+\end{itemize}
+\end{block}
+\end{column}
+\end{columns}
+
+\begin{block}{El valor total de la mercaderia}
+\begin{huge}
+$$ c + v + p$$
+\end{huge}
+on:
+\begin{columns}[c]
+\begin{column}{0.5\textwidth}
+\begin{description}
+\item[c] Capital Constant
+\item[v] Capital Variable
+\end{description}
+\end{column}
+
+\begin{column}{0.5\textwidth}
+\begin{description}
+\item[p] Plusvàlua
+\end{description}
+\end{column}
+\end{columns}
+
+\end{block}
+
+\end{frame}
+
+\subsection{La taxa d'explotació}
+
+\begin{frame}[label=]
+\frametitle{El grau d'explotació de la Força de treball}
+
+\begin{block}{Relacions i mesures clau}
+\begin{description}
+\item[\Large{$\frac{c}{v}$}] Composició orgànica del capital: la proporció entre el capital constant (mitjans de producció) i el capital variable (força de treball) invertits en el procés productiu.
+\item[\Large{$\frac{p}{v}$}] Ràtio o taxa d'explotació de la força de treball: la quantitat de plusvàlua que una unitat de força de treball pot produir.
+\item[\Large{$\frac{p}{c+v}$}] Ràtio o taxa de benefici: la plusvàlua en relació al capital total invertit (constant i variable). És la mesura que guia les decisions dels capitalistes.
+\end{description}
+\end{block}
+
+\begin{block}{}
+\begin{itemize}
+\item Per definició la ràtio de benefici és menor que la ràtio d'explotació.
+\item Per tant una baixa ràtio de benefici pot anar associada a una alta ràtio d'explotació.
+\item Marx es centra en la taxa d'explotació i afirma que per entendre el capitalisme hem d'analitzar aquesta. Però remarca que els capitalistes \textbf{han} de prendre decisions en base a la taxa de benefici.
+\item Tendència a la igualació de la taxa de benefici causada per la competència entre empreses. Els capitalistes es veuen atrapats per la dinàmica de competència. Aquest és un dels mecanismes que expliquen la tendència cíclica a la caiguda de la taxa de benefici (Volum III de El Capital).
+\end{itemize}
+\end{block}
+
+\end{frame}
+
+
+\begin{frame}[label=]
+\frametitle{La taxa d'explotació}
+
+\begin{block}{La taxa d'explotació}
+\begin{itemize}
+\item Relació entre la plusvàlua apropiada pel capitalista i el treball necessari per a reproduir la força de treball (el que es paga als treballadors). 
+\item Es pot expressar també en termes de temps: el temps de treball que crea valor apropiat pel capitalista en relació al temps de treball necessari per generar el valor equivalent al valor que el capitalista paga per la força de treball. 
+\item Un problema important és que és molt difícil de mesurar a la pràctica. El procés de treball és continu i la mercaderia final té el valor expressat per $c + v + p$.
+\item Però el control del temps en el procés de treball és un element clau de gestió de la taxa d'explotació.
+\item Un element central de la lluita de classes és precisament en el conflicte al voltant de la duració de la jornada laboral, l'any laboral (les vacances pagades) i la vida laboral (edat mínima per treballar i edat i condicions de jubilació). Marx dedica el capítol 10 del Volum I a això.
+\end{itemize}
+\end{block}
+
+\end{frame}
+
+
+\subsection{La jornada laboral i la lluita de classes}
+
+\begin{frame}[label=]
+\frametitle{La jornada laboral i la lluita de classes}
+
+La gestió del temps com element central del Capitalisme i de la lluita de classes.
+
+
+\begin{columns}[c]
+\begin{column}{0.5\textwidth}
+\begin{block}{La teoria del valor-treball}
+\begin{itemize}
+\item Explica com el temps de treball socialment necessari es materialitza en mercaderies.
+\item És el valor estàndard que representa el diner: el valor de canvi.
+\item L'element socialment necessari implica que donades unes condicions històriques determinades podem considerar que és un element que es pot determinar amb exactitud.
+\end{itemize}
+\end{block}
+\end{column}
+
+\begin{column}{0.5\textwidth}
+\begin{block}{El valor de la força de treball}
+\begin{itemize}
+\item El valor de la força de treball venuda com a mercaderia en el mercat.
+\item Aquest valor està determinat pel temps de treball necessari per produir les mercaderies necessàries per reproduir la força de treball.
+\item Marx assumeix que aquest valor és fixe en un moment històric concret.
+\item Assumeix també que els capitalistes paguen la força de treball pel que val.
+\end{itemize}
+\end{block}
+\end{column}
+\end{columns}
+
+\begin{block}{La jornada laboral}
+\begin{itemize}
+\item En el transcurs d'un dia de treball arriba un moment en què els treballadors han creat l'equivalent al valor de la seva força de treball com a mercaderia (per exemple 6 hores).
+\item La plusvàlua emergeix perquè els treballadors treballen més hores al dia de les requerides que crear el valor que costa la seva força de treball al mercat.
+\item Quantes més hores treballen? Depen de la durada de la jornada laboral.
+\end{itemize}
+\end{block}
+
+\end{frame}
+
+
+\begin{frame}[label=]
+\frametitle{La jornada laboral i la lluita de classes}
+
+\begin{block}{La lluita de classes determina la durada de la jornada laboral}
+\begin{itemize}
+\item La durada de la jornada laboral no es pot negociar de la mateixa manera que s'intercanvien mercaderies al mercat (guiat per l'intercanvi entre equivalents).
+\item Marx ho il·lustra amb una discussió imaginària entre un empresari i un treballador que argumenten en termes de les lleis de l'intercanvi del liberalisme clàssic:
+{\small\begin{quotation}
+«Hi ha aquí, doncs, una antinòmia, un dret contra un altre dret, tots dos igualment emparats per la llei de l'intercanvi. Entre drets iguals, la força decideix. Per tant, en la història de la producció capitalista, l'establiment d'una norma per a la jornada laboral es presenta com una lluita sobre els límits d'aquesta jornada, una lluita entre el capital col·lectiu, és a dir, la classe dels capitalistes, i el treball col·lectiu, és a dir, la classe treballadora.» \cite[344]{marx:1990}
+\end{quotation}} 
+\item En el volum I del Capital Marx no parla de lluita de classes fins la pàgina 344! Remarca que els resultat de la lluita de classes, i en general dels conflictes polítics, no estan predeterminats.
+\item La introducció de la lluita de classes s'aparta de les arrels de l'economia política clàssica i contemporània, i és un dels fonaments de l'anàlisi marxista: certament ha estat un element central en les lluites polítiques i socials dels últims segles.
+\item El control sobre el temps, especialment sobre el temps de les altres persones, és un element de lluita clau en el capitalisme.
+\item El capitalisme tendeix a exhaurir les fonts de riquesa: els recursos naturals i el poder vital de la força de treball. La competència entre empreses empeny la sobreexplotació de les fonts de riquesa.
+\end{itemize}
+\end{block}
+
+\end{frame}
+
+
+
+\section{El materialisme històric: un intent de síntesi}
+
+\begin{frame}[label=rp]
+\frametitle{El materialisme històric}
+
+\begin{block}{Karl Marx. Pròleg a la Contribució a la crítica de l'economia política (1859)}
+[...] en la producció social de la seva vida els homes estableixen determinades relacions necessàries i independents de la seva voluntat, \textbf{relacions de producció} que corresponen a una fase determinada de desenvolupament de les seves \textbf{forces productives} materials. El conjunt d'aquestes relacions de producció forma \textbf{l'estructura econòmica de la societat}, la base real sobre la que s'aixeca la superestructura jurídica i política i a la que corresponen determinades formes de consciència social. \textbf{El mode de producció de la vida material condiciona el procés de la vida social, política i espiritual en general.} No es la consciència de l'home el que determina el seu ésser, al contrari, \textbf{l'ésser social és el que determina la consciència}. Al arribar a una fase determinada de desenvolupament, les forces productives materials de la societat \textbf{entren en contradicció amb les relacions de producció existents} o, el que no és més que la seva expressió jurídica, amb les relacions de propietat dins les quals s'han desenvolupat fins llavors. De formes de desenvolupament de les forces productives, aquestes relacions es transformen en traves, i \textbf{s'obre així una època de revolució social}. Al canviar la base econòmica es transforma, més o menys ràpidament, tota la immensa superestructura erigida sobre ella. [...]
+\end{block}
+
+\end{frame}
+
+
+\begin{frame}[label=marx]
+\frametitle{Un intent de síntesi}
+
+\begin{block}{Forces productives}
+quelcom que és usat, en sentit ampli, pels agents productors per a fer productes.
+\begin{itemize}
+\item Mitjans de producció
+\begin{itemize}
+\item Instruments de producció: els elements \emph{amb què} treballen els productors (Eines, màquines, edificis).
+\item Matèries primes: els elements \emph{en què} treballen.
+\end{itemize}
+
+\item Força de treball: Entenem per \emph{capacitat} o \emph{força de treball} el conjunt de les condicions físiques i espirituals [intel·lectuals] que es donen en la corporeïtat, en la personalitat vivent de l'home [ésser humà] i que aquest posa en acció al produir valors d'ús de qualsevol classe. \cite[121]{marx:1990}
+
+\item Ciència o coneixement pràctic aplicat a la producció
+\end{itemize}
+\end{block}
+
+\begin{block}{Relacions de producció}
+relacions de poder (propietat) sobre els mitjans de producció i sobre la força de treball.
+\end{block}
+
+\begin{description}
+
+\item[Correspondència i contradicció] entre les forces productives i les relacions de producció
+
+\item[Evolució de les forces productives] com a procés de canvi tecnològic
+
+\end{description}
+\end{frame}
+
+
+\begin{frame}[label=rp]
+\frametitle{Les relacions de producció}
+\begin{quotation}
+Totes les relacions de producció són o bé relacions entre una persona (o grup de persones) i una altra persona (o grup de persones), o bé entre una persona (o grup de persones) i una força productiva (o un grup de forces productives). \cite[34]{cohen:1986}
+\end{quotation}
+
+El conjunt d'aquestes relacions de producció forma l'estructura econòmica de les societats. La relació de les persones amb la seva força de treball i amb els mitjans de producció ens permet fer una classificació de formes socials que han pres històricament les societats humanes. Aquesta classificació és de tipus ideals, la Història és molt complexa i plena de situacions intermitges.
+
+\begin{center}
+\begin{tabular}{c|c|c|}
+És propietari de&\textbf{La seva força de treball}&\textbf{Els mitjans de producció}\\
+\hline
+\textbf{Esclau}&Res&Res\\
+% \hline
+\textbf{Serf}&Part&Part\\
+% \hline
+\textbf{Proletari}&Tota&Res\\
+% \hline
+\textbf{Productor independent}&Tota&Tota\\
+% \hline
+\end{tabular}\\
+\cite[71]{cohen:1986}
+\end{center}
+\end{frame}
+
+
+\begin{frame}[label=con]
+\frametitle{Contradicció entre socialització i valorització}
+\begin{block}{Contradicció entre}
+\begin{description}
+\item[Socialització] La creació de valors d'ús ---a través del procés de treball--- requereix cooperació i internalització dels coneixements relacionats amb la producció per part dels productors directes. El desenvolupament del procés de treball tendeix a incrementar la socialització de les forces productives.
+
+\item[Valorització] La creació de valor de canvi requereix incrementar el control sobre la força de treball i sobre el procés productiu per part dels propietaris dels mitjans de producció. Però, alhora, requereix millorar el procés de treball.
+\end{description}
+\end{block}
+
+\begin{block}{El Capitalisme engendra els seus propis enterramorts}
+Contradicció entre la tendència a la socialització de les forces productives i la persistència de les relacions de producció capitalistes basades en la propietat privada.
+\end{block}
+
+\begin{center}
+{\small\textit{Aquest argument es desenvolupa als capítols 11--15 i a l'annex «Results of the Immediate Process of Production» --- Part 2 d'aquesta sèrie.}}
+\end{center}
+\end{frame}
+
+
+%\begin{frame}[label=]
+%\frametitle{}
+%
+%\begin{columns}[c]
+%\begin{column}{0.5\textwidth}
+%\begin{block}{}
+%\begin{itemize}
+%\item
+%\item
+%\item
+%\item
+%\end{itemize}
+%\end{block}
+%\end{column}
+%
+%\begin{column}{0.5\textwidth}
+%\begin{block}{}
+%\begin{itemize}
+%\item
+%\item
+%\item
+%%\item
+%\end{itemize}
+%\end{block}
+%\end{column}
+%\end{columns}
+
+%\end{frame}
+
+
+%\begin{frame}[label=]
+%\frametitle{}
+%
+%\begin{block}{}
+%\begin{itemize}
+%\item
+%\item
+%\item
+%\item
+%\end{itemize}
+%\end{block}
+%
+%\begin{block}{}
+%\begin{itemize}
+%\item
+%\item
+%\item
+%\item
+%\end{itemize}
+%\end{block}
+%
+%\end{frame}
+
+
+\begin{frame}[label=sintesi]
+\frametitle{Síntesi: els conceptes centrals del Capital}
+
+\begin{block}{Flux conceptual dels capítols 1--10}
+\begin{enumerate}
+\item \textbf{Mercaderia}: dualitat entre valor d'ús i valor de canvi, que correspon a la dualitat entre treball concret i treball abstracte.
+\item \textbf{Valor}: temps de treball socialment necessari per a produir una mercaderia. Relació social immaterial però objectiva.
+\item \textbf{Fetitxisme}: les relacions socials de producció apareixen com relacions entre coses.
+\item \textbf{Diners}: equivalent universal que mesura el valor i facilita la circulació. Les seves funcions generen tensions que obren la possibilitat del crèdit.
+\item \textbf{Capital}: procés D-M-D'. Valor en moviment amb l'objectiu de fer més diners. No és una cosa sinó un procés.
+\item \textbf{Força de treball}: l'única mercaderia que al consumir-la genera més valor del que costa.
+\item \textbf{Plusvàlua}: valor generat pel treballador per sobre del valor de la seva força de treball, apropiat pel capitalista.
+\item \textbf{Lluita de classes}: la durada de la jornada laboral no es pot resoldre apel·lant a drets o a intercanvis justos. Entre drets iguals, la força decideix.
+\end{enumerate}
+\end{block}
+
+\end{frame}
+
+
+\begin{frame}[label=biblio]
+\frametitle{Bibliografia}
+% Bibliografia
+\bibliographystyle{chicago}
+\bibliography{biblio}
+\end{frame}
+
+\end{document}
